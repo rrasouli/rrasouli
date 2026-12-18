@@ -6,7 +6,7 @@ Senior Software Engineer on OpenShift Windows Containers. I build the provisioni
 
 #### Flagships
 
-**1. [openshift/terraform-windows-provisioner](https://github.com/openshift/terraform-windows-provisioner) - Most important**
+**1. [openshift/terraform-windows-provisioner](https://github.com/openshift/terraform-windows-provisioner)**
 Terraform automation for Windows BYOH node provisioning across AWS, Azure, GCP, vSphere, Nutanix and bare metal.
 Founder and OWNERS approver. 21 PRs, 15 commits. Vendor-neutral, infra auto-detected from Linux workers, single generic bootstrap for all platforms.
 
@@ -33,4 +33,5 @@ Go, Python, Terraform, Shell, Kubernetes/OpenShift, Prow CI, Polarion, Jira, Rep
 - GitHub: [@rrasouli](https://github.com/rrasouli)
 - Company: Red Hat
 - Location: Tel Aviv
+- email: rasuli1@gmail.com
 

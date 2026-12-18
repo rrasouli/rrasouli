@@ -1,4 +1,4 @@
-### Senior Engineer @ Red Hat. Distributed systems - Windows on OpenShift. CI test development. Open source since 2015.
+### Senior Engineer @ Red Hat. Distributed systems - Windows on OpenShift. CI, test development. Open source since 2015.
 
 Senior Software Engineer on OpenShift Windows Containers. I build the provisioning and test infrastructure that brings Windows BYOH nodes to OpenShift at scale.
 

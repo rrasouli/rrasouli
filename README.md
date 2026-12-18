@@ -28,4 +28,4 @@ Go, Python, Terraform, OpenShift/K8s, Prow CI, Polarion, Jira
 #### Profile
 
 - GitHub: [@rrasouli](https://github.com/rrasouli) - Red Hat, Tel Aviv
-- 200+ PRs merged to openshift/*
+- Email: rasuli1@gmail.com
